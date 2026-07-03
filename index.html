@@ -32,6 +32,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-T2EJQYW3BZ');
+  gtag('config', 'AW-18277929006');
 </script>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -346,6 +347,9 @@
         if (response.ok) {
           form.style.display = 'none';
           document.getElementById('form-success').style.display = 'block';
+          gtag('event', 'conversion', {
+            'send_to': 'AW-18277929006/w2KbCPPe0sYcEK6gzItE'
+          });
         } else {
           btn.textContent = 'Something went wrong. Try again.';
           btn.disabled = false;
