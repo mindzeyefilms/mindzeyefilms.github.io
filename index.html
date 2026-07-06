@@ -297,10 +297,13 @@
           <option>Post-Production</option>
           <option>Other</option>
         </select>
+      <div class="form-field">
+        <label for="location">Project location</label>
+        <input type="text" id="location" name="location" placeholder="e.g. St. George's, Grenada">
       </div>
       <div class="form-field">
-        <label for="message">Tell us about your project</label>
-        <textarea id="message" name="message" placeholder="Brief description, timeline, budget range..."></textarea>
+        <label for="message">Tell us about your project *</label>
+        <textarea id="message" name="message" required placeholder="Brief description, timeline, budget range..."></textarea>
       </div>
       <button type="submit" class="form-submit">Send enquiry</button>
     </form>
