@@ -13,13 +13,17 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root { --black: #0A0A0A; --card: #141414; --white: #F5F5F0; --red: #C41E1E; --grey: #6B6B6B; --border: rgba(255,255,255,0.08); --gold: #C9A227; }
   body { background: var(--black); color: var(--white); font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 3rem 1.5rem 4rem; }
+
   .links-logo { height: 56px; width: auto; object-fit: contain; margin-bottom: 1.5rem; }
   .links-title { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400; margin-bottom: 0.4rem; text-align: center; }
   .links-sub { font-size: 0.8rem; color: var(--grey); text-align: center; margin-bottom: 2.5rem; max-width: 320px; letter-spacing: 0.02em; }
+
   .links-container { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 0.85rem; }
+
   .section-divider { display: flex; align-items: center; gap: 0.75rem; margin: 1.5rem 0 0.5rem; }
   .section-divider span { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); white-space: nowrap; }
   .section-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
   .link-btn { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.4rem; background: var(--card); border: 1px solid var(--border); text-decoration: none; color: var(--white); transition: border-color 0.2s, transform 0.15s; }
   .link-btn:hover { border-color: var(--red); transform: translateX(2px); }
   .link-btn-main { display: flex; flex-direction: column; gap: 0.15rem; }
@@ -27,27 +31,41 @@
   .link-btn-sub { font-size: 0.72rem; color: var(--grey); }
   .link-btn-arrow { color: var(--grey); font-size: 1rem; flex-shrink: 0; transition: color 0.2s; }
   .link-btn:hover .link-btn-arrow { color: var(--red); }
+
   .link-btn.rentals-link { border-color: rgba(201,162,39,0.3); }
   .link-btn.rentals-link:hover { border-color: var(--gold); }
   .link-btn.rentals-link:hover .link-btn-arrow { color: var(--gold); }
+
   .social-row { display: flex; gap: 0.75rem; justify-content: center; margin-top: 2.5rem; }
   .social-icon { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid var(--border); border-radius: 50%; color: var(--grey); text-decoration: none; transition: color 0.2s, border-color 0.2s; }
   .social-icon:hover { color: var(--white); border-color: var(--white); }
   .social-icon svg { width: 16px; height: 16px; fill: currentColor; }
+
   .links-footer { margin-top: 2.5rem; font-size: 0.7rem; color: var(--grey); text-align: center; }
   .links-footer a { color: var(--grey); text-decoration: underline; }
   .links-footer a:hover { color: var(--white); }
 </style>
 </head>
 <body>
+
 <img src="logo.jpg" alt="Mindzeye Films" class="links-logo">
 <h1 class="links-title">Mindzeye Films</h1>
 <p class="links-sub">Audiovisual & film production — Grenada, Caribbean & international</p>
+
 <div class="links-container">
+
   <a href="index.html#reel" class="link-btn">
     <div class="link-btn-main">
       <span class="link-btn-title">Watch Our Reel</span>
       <span class="link-btn-sub">Demo Reel 2025</span>
+    </div>
+    <span class="link-btn-arrow">→</span>
+  </a>
+
+  <a href="about.html" class="link-btn">
+    <div class="link-btn-main">
+      <span class="link-btn-title">About & Behind the Lens</span>
+      <span class="link-btn-sub">Meet the team & behind the scenes</span>
     </div>
     <span class="link-btn-arrow">→</span>
   </a>
@@ -58,6 +76,7 @@
     </div>
     <span class="link-btn-arrow">→</span>
   </a>
+
   <a href="press.html" class="link-btn">
     <div class="link-btn-main">
       <span class="link-btn-title">Press</span>
@@ -65,6 +84,7 @@
     </div>
     <span class="link-btn-arrow">→</span>
   </a>
+
   <a href="index.html#contact" class="link-btn">
     <div class="link-btn-main">
       <span class="link-btn-title">Work With Us</span>
@@ -72,7 +92,9 @@
     </div>
     <span class="link-btn-arrow">→</span>
   </a>
+
   <div class="section-divider"><span>Mindzeye Rentals</span></div>
+
   <a href="rentals.html" class="link-btn rentals-link">
     <div class="link-btn-main">
       <span class="link-btn-title">Browse Equipment</span>
@@ -80,6 +102,7 @@
     </div>
     <span class="link-btn-arrow">→</span>
   </a>
+
   <a href="https://www.instagram.com/mindzeye_rentals" target="_blank" rel="noopener" class="link-btn rentals-link">
     <div class="link-btn-main">
       <span class="link-btn-title">@mindzeye_rentals</span>
@@ -87,7 +110,9 @@
     </div>
     <span class="link-btn-arrow">→</span>
   </a>
+
 </div>
+
 <div class="social-row">
   <a href="https://vimeo.com/1168676581" target="_blank" rel="noopener" class="social-icon" aria-label="Vimeo">
     <svg viewBox="0 0 24 24"><path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881L5.322 11.4C4.603 8.816 3.834 7.522 3.01 7.522c-.179 0-.806.378-1.881 1.132L0 7.197c1.185-1.044 2.351-2.084 3.501-3.128C5.08 2.701 6.266 1.984 7.055 1.91c1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.507.539 2.45 1.131 3.674 1.776 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.868 3.434-5.757 6.762-5.637 2.473.06 3.628 1.664 3.48 4.807z"/></svg>
@@ -105,6 +130,8 @@
     <svg viewBox="0 0 24 24"><path d="M14.31 9.588v.005c-.077-.048-.227-.07-.42-.07v4.815c.27 0 .44-.06.5-.18.062-.12.095-.43.095-.93v-2.97c0-.43-.008-.71-.025-.83-.017-.12-.064-.2-.14-.26l-.01.42zm-9.919.882H3.22v4.624h1.07c.35 0 .59-.04.72-.12.13-.08.22-.22.26-.4.04-.186.064-.54.064-1.06V12c0-.52-.017-.87-.05-1.05-.034-.177-.106-.3-.216-.38-.11-.077-.34-.116-.68-.116l.023.016zM24 2.23v19.54c0 1.22-.99 2.23-2.21 2.23H2.23C1.01 24 0 23.01 0 21.77V2.23C0 1.01.99 0 2.23 0h19.56C23.01 0 24 .99 24 2.23zm-20.88 14.09H1.56V7.58h1.56v8.74zm3.2 0H4.85V7.58h2.3l1.38 5.17 1.37-5.17h2.3v8.74H10.7v-5.46l-1.53 5.46H8.11l-1.52-5.48-.25 5.48-.01-.01zm8.33-.69c0 .51-.04.9-.11 1.16-.08.26-.22.46-.43.6-.21.14-.49.21-.83.21-.28 0-.56-.05-.82-.16-.26-.1-.46-.25-.6-.43l-.14.51h-1.44V7.58h1.58v2.89c.16-.19.35-.34.59-.44.23-.1.5-.15.78-.15.36 0 .65.07.87.22.22.14.38.34.47.58.09.25.14.68.14 1.3l-.04 4.36.02-.02zm4.59-1.34h-3.03v1.05c0 .45.015.73.045.84.03.11.1.16.21.16.14 0 .22-.06.256-.19.034-.13.05-.44.05-.94v-.38h1.47v.41c0 .5-.02.86-.06 1.09-.04.23-.14.44-.3.63-.16.2-.37.34-.63.44-.26.1-.57.15-.92.15-.35 0-.65-.05-.9-.14-.25-.09-.46-.23-.62-.42-.16-.19-.27-.4-.32-.63-.05-.23-.08-.57-.08-1.03v-2.6c0-.52.04-.92.12-1.19.08-.27.25-.5.5-.67.25-.17.55-.26.9-.26.41 0 .74.09.99.27.25.18.42.42.5.72.09.3.13.73.13 1.29v.61l.02.01z"/></svg>
   </a>
 </div>
+
 <p class="links-footer">© 2026 Mindzeye Films · <a href="index.html">mindzeyefilms.com</a></p>
+
 </body>
 </html>
