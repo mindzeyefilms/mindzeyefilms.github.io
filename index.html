@@ -386,13 +386,9 @@
     btn.classList.remove('open');
   }
   const heroVideo = document.getElementById('hero-video');
-  if (heroVideo) {
-    heroVideo.addEventListener('load', function() {
-      setTimeout(() => heroVideo.classList.add('loaded'), 300);
-    });
-    // Fallback in case the load event doesn't fire as expected
-    setTimeout(() => heroVideo.classList.add('loaded'), 3000);
-  }
+if (heroVideo) {
+  setTimeout(() => heroVideo.classList.add('loaded'), 6000);
+}
   const reveals = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
