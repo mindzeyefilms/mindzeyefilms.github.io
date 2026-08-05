@@ -56,8 +56,9 @@
   .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   .hero { position: relative; height: 100vh; min-height: 500px; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 2.5rem 4rem; overflow: hidden; }
   .hero-bg { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,10,10,0.3) 0%, rgba(10,10,10,0.1) 40%, rgba(10,10,10,0.7) 75%, rgba(10,10,10,1) 100%); z-index: 1; }
-  .hero-reel { position: absolute; inset: 0; z-index: 0; background: url('IMG_8881.jpg') center center / cover no-repeat; }
-  .hero-reel iframe { width: 100%; height: 100%; object-fit: cover; pointer-events: none; opacity: 0; transition: opacity 0.8s ease; }
+  .hero-reel { position: absolute; inset: 0; z-index: 0; }
+  .hero-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .hero-reel iframe { width: 100%; height: 100%; object-fit: cover; pointer-events: none; opacity: 0; transition: opacity 0.8s ease; position: relative; z-index: 1; }
   .hero-reel iframe.loaded { opacity: 1; }
   .hero-content { position: relative; z-index: 2; max-width: 900px; }
   .hero-eyebrow { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); margin-bottom: 1rem; }
@@ -162,6 +163,7 @@
 </nav>
 <section class="hero">
   <div class="hero-reel">
+    <img src="IMG_8881.jpg" alt="Mindzeye Films" class="hero-poster">
     <iframe id="hero-video" src="https://player.vimeo.com/video/1168676581?autoplay=1&muted=1&loop=1&background=1&quality=1080p&dnt=1&transparent=0" allow="autoplay; fullscreen" frameborder="0" loading="eager" importance="high" title="Mindzeye Films Demo Reel 2025"></iframe>
   </div>
   <div class="hero-bg"></div>
@@ -386,9 +388,9 @@
     btn.classList.remove('open');
   }
   const heroVideo = document.getElementById('hero-video');
-if (heroVideo) {
-  setTimeout(() => heroVideo.classList.add('loaded'), 8000);
-}
+  if (heroVideo) {
+    setTimeout(() => heroVideo.classList.add('loaded'), 3000);
+  }
   const reveals = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
